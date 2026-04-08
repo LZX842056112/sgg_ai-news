@@ -1,0 +1,45 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "csv",
+  "dataset_size": 287158400,
+  "description": "",
+  "download_checksums": {
+    "D:/Projects/SGG/sgg_ai-news/data/raw/news.csv": {
+      "num_bytes": 285753195,
+      "checksum": null
+    }
+  },
+  "download_size": 285753195,
+  "features": {
+    "input_ids": {
+      "feature": {
+        "dtype": "int32",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "labels": {
+      "dtype": "int64",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 572911595,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 287158400,
+      "num_examples": 176466,
+      "dataset_name": "csv"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
